@@ -167,3 +167,7 @@ Exit game - Salir
 
 ## ✨ Conclusión
 **CodeQuest** es un proyecto completo que combina estructuras de control, arrays, validación de errores y organización por ramas, todo dentro de un juego de consola entretenido y ampliable.
+
+## ✒️ Autora
+
+* **María Baos** - [*xMaariaTx*](https://github.com/xMaariaTx)
